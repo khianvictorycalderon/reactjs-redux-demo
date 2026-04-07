@@ -10,10 +10,23 @@ const counterSlice = createSlice({
     }
 });
 
+const userSlice = createSlice({
+    name: "user",
+    initialState: "John Doe",
+    reducers: {
+        update: (state, action) => state = action.payload
+    }
+})
+
 export const {
     increment,
     decrement,
     reset
 } = counterSlice.actions;
 
-export default counterSlice.reducer;
+export const {
+    update
+} = userSlice.actions;
+
+export const counterReducer = counterSlice.reducer;
+export const userReducer = userSlice.reducer;
