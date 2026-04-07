@@ -1,4 +1,4 @@
-import { increment, decrement, reset, update } from "./feature/counter-slice";
+import { increment, decrement, reset, update } from "./feature/slices";
 import { useAppDispatch, useAppSelector } from "./redux/hook";
 
 export default function App() {
