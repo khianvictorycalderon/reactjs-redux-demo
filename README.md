@@ -7,7 +7,7 @@ State management with ReactJS.
 ## To run this project:
 1. Clone this repository `git clone https://github.com/khianvictorycalderon/react-redux-demo.git`
 2. Run `npm install`
-3. Run `npm run dev`
+3. Run `npm start`
 
 ---
 

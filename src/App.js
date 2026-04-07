@@ -1,7 +1,13 @@
+import { useAppSelector } from "./redux/hook";
+
 export default function App() {
+
+  const count = useAppSelector((state) => state.counter);
+  const dispatch = useAppSelector();
+
   return (
-    <h1>
-      ReactJS Redux Demo
-    </h1>
+    <div>
+      
+    </div>
   );
 }
