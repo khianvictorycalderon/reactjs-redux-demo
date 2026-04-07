@@ -8,4 +8,12 @@ const counterSlice = createSlice({
         decrement: (state) => state - 1,
         reset: (state) => state = 0
     }
-})
+});
+
+export const {
+    increment,
+    decrement,
+    reset
+} = counterSlice.actions;
+
+export default counterSlice.reducer;
